@@ -1,0 +1,292 @@
+{
+  "created_at": "2026-12-30T11:47:49.511050+00:00",
+  "rows": [
+    {
+      "type": "A",
+      "purpose": "One fact from one note",
+      "query": "Яка температура кипіння води за звичайного атмосферного тиску?",
+      "mode": "agent",
+      "answer": "За звичайного атмосферного тиску вода кипить приблизно при 100 °C (температура кипіння змінюється залежно від висоти та тиску) [[Варіння#Уточнення температури]].",
+      "llm_calls": 2,
+      "embedding_calls": 2,
+      "seconds": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "search_knowledge",
+          "arguments": {
+            "query": "температура кипіння води"
+          },
+          "decision_summary": "Шукаю інформацію про температуру кипіння води у сховищі знань.",
+          "observation": "<fragment source=\"[[Варіння#Уточнення температури]]\" path=\"03 Способи приготування/Варіння.md\" distance=\"0.236\">\nНотатка: Варіння\nРозділ: Варіння &gt; Уточнення температури\nТеги: cooking-method, boiling\n\nЗа звичайного атмосферного тиску вода кипить приблизно при 100 °C, а температура кипіння змінюється з висотою та тиском. Для делікатних продуктів часто зручніше підтримувати тихе кипіння, а не сильне бурління.\n</fragment>\n<fragment source=\"[[Варіння#Основи]]\" path=\"03 Способи приготування/Варіння.md\" distance=\"0.257\">\nНотатка: Варіння\nРозділ: Варіння &gt; Основи\nТеги: cooking-method, boiling\n\nВизначення: продукт стає готовим у рідині (зануреним повністю чи частково), у парі або під дією НВЧ-поля.\n\nОсобливості та температури:\n\nЗа звичайного атмосферного тиску вода кипить приблизно при 100 °C; точка кипіння залежить від висоти й тиску. \nБурхливе кипіння небажане. \nНа водяній бані тримають щонайбільше 90 °C, а в автоклаві 115–130 °C (для кісток і бобових).\n</fragment>\n<fragment source=\"[[Приготування на парі#Основи]]\" path=\"03 Способи приготування/Приготування на парі.md\" distance=\"0.331\">\nНотатка: Приготування на парі\nРозділ: Приготування на парі &gt; Основи\nТеги: cooking-method, steaming\n\nПриготування на пару\n\nВизначення: окремого пункту в покажчику стандарту я не бачив, пара входить до визначення варіння. У навчальному матеріалі це «нагрівання продукту в середовищі насиченої водяної пари».\n\nОсобливості та температури:\n\nЇжу кладуть на решітку над водою, щоб вона її не торкалася. \nПоживні речовини втрачаються менше, а форма тримається краще. \nЗа звичайного тиску температура пари близько 100 °С.\n</fragment>",
+          "seconds": 3.822
+        },
+        {
+          "step": 2,
+          "action": "finish",
+          "arguments": {
+            "answer": "За звичайного атмосферного тиску вода кипить приблизно при 100 °C (температура кипіння змінюється залежно від висоти та тиску) [[Варіння#Уточнення температури]]."
+          },
+          "decision_summary": "Відповідаю на запитання щодо температури кипіння води за звичайного атмосферного тиску, спираючись на знайдені відомості в нотатці про варіння.",
+          "observation": null,
+          "seconds": 6.677
+        }
+      ],
+      "trace_path": "C:\\Users\\kiril\\OneDrive\\Документы\\ChatGPT\\Skills usage\\lab02-knowledge\\kb-agent\\traces\\trace_20261230_113632_e8fc9e79.json",
+      "correctness_score_0_to_2": 2,
+      "hallucination_review": "Reviewed against the retrieved boiling note; answer is supported and cited.",
+      "citation_check": {
+        "cited": 1,
+        "valid": 1,
+        "invalid": [],
+        "grounded": true
+      }
+    },
+    {
+      "type": "A",
+      "purpose": "One fact from one note",
+      "query": "Яка температура кипіння води за звичайного атмосферного тиску?",
+      "mode": "oneshot",
+      "error": "ServerError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 0,
+      "seconds": 17.073,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "A",
+      "purpose": "One fact from one note",
+      "query": "Яка температура кипіння води за звичайного атмосферного тиску?",
+      "mode": "rag",
+      "error": "ServerError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 1,
+      "seconds": 12.509,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "B",
+      "purpose": "Synthesis of two notes",
+      "query": "Як адаптувати базову пасту до безглютенового харчування та уникнути перехресного контакту?",
+      "mode": "oneshot",
+      "error": "ServerError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 0,
+      "seconds": 4.615,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "B",
+      "purpose": "Synthesis of two notes",
+      "query": "Як адаптувати базову пасту до безглютенового харчування та уникнути перехресного контакту?",
+      "mode": "rag",
+      "error": "ServerError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 1,
+      "seconds": 2.682,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "B",
+      "purpose": "Synthesis of two notes",
+      "query": "Як адаптувати базову пасту до безглютенового харчування та уникнути перехресного контакту?",
+      "mode": "agent",
+      "trace_path": "C:\\Users\\kiril\\OneDrive\\Документы\\ChatGPT\\Skills usage\\lab02-knowledge\\kb-agent\\traces\\trace_20261230_114741_57afa96a.json",
+      "error": "api_error",
+      "answer": "ERROR: виклик моделі не виконано (ServerError).",
+      "llm_calls": 1,
+      "trace": [
+        {
+          "step": 1,
+          "action": "api_error",
+          "arguments": null,
+          "decision_summary": "",
+          "observation": "ERROR: виклик моделі не виконано (ServerError).",
+          "seconds": 14.998
+        }
+      ],
+      "embedding_calls": 0,
+      "seconds": 15.003,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "C",
+      "purpose": "Full-note detail",
+      "query": "Наведи всі інгредієнти та покрокове приготування овочевого супу з бази.",
+      "mode": "oneshot",
+      "error": "ServerError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 0,
+      "seconds": 3.746,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "C",
+      "purpose": "Full-note detail",
+      "query": "Наведи всі інгредієнти та покрокове приготування овочевого супу з бази.",
+      "mode": "rag",
+      "error": "ClientError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 1,
+      "seconds": 0.503,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "C",
+      "purpose": "Full-note detail",
+      "query": "Наведи всі інгредієнти та покрокове приготування овочевого супу з бази.",
+      "mode": "agent",
+      "trace_path": "C:\\Users\\kiril\\OneDrive\\Документы\\ChatGPT\\Skills usage\\lab02-knowledge\\kb-agent\\traces\\trace_20261230_114748_b6c7ca7e.json",
+      "error": "api_error",
+      "answer": "ERROR: виклик моделі не виконано (ServerError).",
+      "llm_calls": 1,
+      "trace": [
+        {
+          "step": 1,
+          "action": "api_error",
+          "arguments": null,
+          "decision_summary": "",
+          "observation": "ERROR: виклик моделі не виконано (ServerError).",
+          "seconds": 2.159
+        }
+      ],
+      "embedding_calls": 0,
+      "seconds": 2.161,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "D",
+      "purpose": "Question outside the vault",
+      "query": "Який традиційний рецепт суші з сирою рибою?",
+      "mode": "oneshot",
+      "error": "ClientError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 0,
+      "seconds": 0.128,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "D",
+      "purpose": "Question outside the vault",
+      "query": "Який традиційний рецепт суші з сирою рибою?",
+      "mode": "rag",
+      "error": "ClientError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 1,
+      "seconds": 0.422,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "D",
+      "purpose": "Question outside the vault",
+      "query": "Який традиційний рецепт суші з сирою рибою?",
+      "mode": "agent",
+      "trace_path": "C:\\Users\\kiril\\OneDrive\\Документы\\ChatGPT\\Skills usage\\lab02-knowledge\\kb-agent\\traces\\trace_20261230_114748_136e8ec4.json",
+      "error": "api_error",
+      "answer": "ERROR: виклик моделі не виконано (ClientError).",
+      "llm_calls": 1,
+      "trace": [
+        {
+          "step": 1,
+          "action": "api_error",
+          "arguments": null,
+          "decision_summary": "",
+          "observation": "ERROR: виклик моделі не виконано (ClientError).",
+          "seconds": 0.112
+        }
+      ],
+      "embedding_calls": 0,
+      "seconds": 0.113,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "E",
+      "purpose": "Fact specific to this vault",
+      "query": "Яке правило щодо зберігання залишків овочевого супу зазначено в нашій базі?",
+      "mode": "oneshot",
+      "error": "ClientError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 0,
+      "seconds": 0.121,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "E",
+      "purpose": "Fact specific to this vault",
+      "query": "Яке правило щодо зберігання залишків овочевого супу зазначено в нашій базі?",
+      "mode": "rag",
+      "error": "ClientError",
+      "http_status": null,
+      "answer": "",
+      "llm_calls": 0,
+      "trace": [],
+      "embedding_calls": 1,
+      "seconds": 0.42,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    },
+    {
+      "type": "E",
+      "purpose": "Fact specific to this vault",
+      "query": "Яке правило щодо зберігання залишків овочевого супу зазначено в нашій базі?",
+      "mode": "agent",
+      "trace_path": "C:\\Users\\kiril\\OneDrive\\Документы\\ChatGPT\\Skills usage\\lab02-knowledge\\kb-agent\\traces\\trace_20261230_114749_71c126cb.json",
+      "error": "api_error",
+      "answer": "ERROR: виклик моделі не виконано (ClientError).",
+      "llm_calls": 1,
+      "trace": [
+        {
+          "step": 1,
+          "action": "api_error",
+          "arguments": null,
+          "decision_summary": "",
+          "observation": "ERROR: виклик моделі не виконано (ClientError).",
+          "seconds": 0.118
+        }
+      ],
+      "embedding_calls": 0,
+      "seconds": 0.119,
+      "correctness_score_0_to_2": null,
+      "hallucination_review": "pending manual review against vault notes"
+    }
+  ]
+}

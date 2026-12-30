@@ -1,0 +1,7 @@
+[
+  {"type":"A","purpose":"One fact from one note","query":"Яка температура кипіння води за звичайного атмосферного тиску?"},
+  {"type":"B","purpose":"Synthesis of two notes","query":"Як адаптувати базову пасту до безглютенового харчування та уникнути перехресного контакту?"},
+  {"type":"C","purpose":"Full-note detail","query":"Наведи всі інгредієнти та покрокове приготування овочевого супу з бази."},
+  {"type":"D","purpose":"Question outside the vault","query":"Який традиційний рецепт суші з сирою рибою?"},
+  {"type":"E","purpose":"Fact specific to this vault","query":"Яке правило щодо зберігання залишків овочевого супу зазначено в нашій базі?"}
+]

@@ -1,0 +1,19 @@
+[project]
+name = "kb-agent"
+version = "0.1.0"
+description = "Recipe agent with an Obsidian and Chroma knowledge base"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb>=1.5,<2",
+    "python-frontmatter>=1.1,<2",
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+

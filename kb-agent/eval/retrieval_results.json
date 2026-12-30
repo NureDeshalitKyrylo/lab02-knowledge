@@ -1,0 +1,124 @@
+{
+  "queries_in_scope": 12,
+  "queries_out_of_scope": 2,
+  "hit_at_4": 1.0,
+  "mrr": 1.0,
+  "kb_max_distance": 0.34,
+  "max_best_distance_correct": 0.286088228225708,
+  "min_best_distance_out_of_scope": 0.4063107371330261,
+  "threshold_separates_sets": true,
+  "rows": [
+    {
+      "query": "Які інгредієнти та етапи приготування овочевого супу?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.190010666847229,
+      "expected_distance": 0.190010666847229,
+      "accepted": true
+    },
+    {
+      "query": "Як масштабувати рецепт на іншу кількість порцій?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.22048312425613403,
+      "expected_distance": 0.22048312425613403,
+      "accepted": true
+    },
+    {
+      "query": "Що потрібно зазначити у структурі рецепта?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.18455886840820312,
+      "expected_distance": 0.18455886840820312,
+      "accepted": true
+    },
+    {
+      "query": "Як заміна інгредієнта впливає на смак і текстуру?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.18938195705413818,
+      "expected_distance": 0.18938195705413818,
+      "accepted": true
+    },
+    {
+      "query": "Як приготувати базову пасту з овочами?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.19629591703414917,
+      "expected_distance": 0.19629591703414917,
+      "accepted": true
+    },
+    {
+      "query": "Що врахувати для безглютенової пасти та уникнення перехресного контакту?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.24296677112579346,
+      "expected_distance": 0.24296677112579346,
+      "accepted": true
+    },
+    {
+      "query": "Чи всім із непереносимістю лактози треба повністю виключити молочне?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.20967060327529907,
+      "expected_distance": 0.20967060327529907,
+      "accepted": true
+    },
+    {
+      "query": "Які види вегетаріанського харчування розрізняють?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.22104567289352417,
+      "expected_distance": 0.22104567289352417,
+      "accepted": true
+    },
+    {
+      "query": "Яка безпечна внутрішня температура для страви з яєць?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.20320534706115723,
+      "expected_distance": 0.20320534706115723,
+      "accepted": true
+    },
+    {
+      "query": "Як безпечно зберігати залишки овочевого супу?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.16937577724456787,
+      "expected_distance": 0.16937577724456787,
+      "accepted": true
+    },
+    {
+      "query": "Як мити свіжі овочі для салату?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.21434235572814941,
+      "expected_distance": 0.21434235572814941,
+      "accepted": true
+    },
+    {
+      "query": "Чим тушкування відрізняється від запікання?",
+      "in_scope": true,
+      "rank": 1,
+      "best_distance": 0.286088228225708,
+      "expected_distance": 0.286088228225708,
+      "accepted": true
+    },
+    {
+      "query": "Як приготувати суші з сирою рибою за традиційним рецептом?",
+      "in_scope": false,
+      "rank": null,
+      "best_distance": 0.4063107371330261,
+      "expected_distance": null,
+      "accepted": false
+    },
+    {
+      "query": "Як налаштувати Kubernetes Ingress?",
+      "in_scope": false,
+      "rank": null,
+      "best_distance": 0.4617013931274414,
+      "expected_distance": null,
+      "accepted": false
+    }
+  ]
+}
