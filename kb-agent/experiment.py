@@ -32,7 +32,8 @@ def run_experiment() -> dict:
                      "mode": "agent", "answer": data.get("final_answer", ""),
                      "llm_calls": data.get("llm_calls", 0),
                      "embedding_calls": data.get("embedding_calls", 0), "seconds": None,
-                     "trace": data.get("trace", []), "trace_path": str(trace_path),
+                     "trace": data.get("trace", []),
+                     "trace_path": trace_path.relative_to(Path(__file__).parent).as_posix(),
                      "correctness_score_0_to_2": None,
                      "hallucination_review": "pending manual review against vault notes"})
         existing_keys.add((case["type"], "agent"))
@@ -60,7 +61,8 @@ def run_experiment() -> dict:
                     llm_calls = state.llm_calls
                     trace = state.trace
                     if state.trace:
-                        row["trace_path"] = str(save_trace(state, tools.store.embedder.calls))
+                        saved = save_trace(state, tools.store.embedder.calls)
+                        row["trace_path"] = saved.relative_to(Path(__file__).resolve().parent).as_posix()
                     if state.stop_reason != "finish":
                         row["error"] = state.stop_reason or "agent did not finish"
                 row.update(answer=answer, llm_calls=llm_calls, trace=trace)
